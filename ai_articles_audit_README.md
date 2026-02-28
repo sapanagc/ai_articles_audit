@@ -1,10 +1,10 @@
-# 📊 AI Articles Data Licensing Audit
+# AI Articles Data Licensing Audit
 
 A full data quality audit on a 150-row dataset of AI research articles, built to simulate real data licensing workflows at AI companies.
 
 ---
 
-## 📋 Project Summary
+## Project Summary
 
 | Metric | Result |
 |---|---|
@@ -18,7 +18,7 @@ A full data quality audit on a 150-row dataset of AI research articles, built to
 
 ---
 
-## 🔍 What The Audit Checks
+## What The Audit Checks
 
 | Check | Why It Matters |
 |---|---|
@@ -29,7 +29,7 @@ A full data quality audit on a 150-row dataset of AI research articles, built to
 
 ---
 
-## 📊 Key Findings
+## Key Findings
 
 **License type breakdown:**
 - CC-BY: most common (permissive, ideal for AI training)
@@ -43,14 +43,14 @@ A full data quality audit on a 150-row dataset of AI research articles, built to
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Python 3
 - pandas
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 **1. Clone the repository**
 ```bash
@@ -76,7 +76,7 @@ The script generates `audit_report_large.csv` with:
 
 ---
 
-## 📁 Files
+## Files
 
 | File | Description |
 |---|---|
@@ -87,7 +87,7 @@ The script generates `audit_report_large.csv` with:
 
 ---
 
-## 🗺️ What I Learned
+## What I Learned
 
 - How to audit real datasets using Python and pandas
 - Why license type completeness is critical in AI data licensing
@@ -96,7 +96,7 @@ The script generates `audit_report_large.csv` with:
 
 ---
 
-## 👤 Author
+## Author
 
 **sapanagc** — Aspiring Data Licensing Analyst  
 Learning Python · Pandas · SQL for AI data licensing roles  
